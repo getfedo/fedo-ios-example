@@ -7,7 +7,7 @@
 	objects = {
 
 /* Begin PBXBuildFile section */
-		89D19D223083693A00C6280C /* FedoKit in Frameworks */ = {isa = PBXBuildFile; productRef = 89D19D213083693A00C6280C /* FedoKit */; };
+		895AD2A4308E010C001A2D03 /* FedoKit in Frameworks */ = {isa = PBXBuildFile; productRef = 895AD2A3308E010C001A2D03 /* FedoKit */; };
 /* End PBXBuildFile section */
 
 /* Begin PBXContainerItemProxy section */
@@ -58,7 +58,7 @@
 			isa = PBXFrameworksBuildPhase;
 			buildActionMask = 2147483647;
 			files = (
-				89D19D223083693A00C6280C /* FedoKit in Frameworks */,
+				895AD2A4308E010C001A2D03 /* FedoKit in Frameworks */,
 			);
 			runOnlyForDeploymentPostprocessing = 0;
 		};
@@ -129,7 +129,7 @@
 			);
 			name = "fedo-ios-example";
 			packageProductDependencies = (
-				89D19D213083693A00C6280C /* FedoKit */,
+				895AD2A3308E010C001A2D03 /* FedoKit */,
 			);
 			productName = "fedo-ios-example";
 			productReference = 89861F3F3059283D00166042 /* fedo-ios-example.app */;
@@ -187,7 +187,7 @@
 			mainGroup = 89861F363059283D00166042;
 			minimizedProjectReferenceProxies = 1;
 			packageReferences = (
-				89D19D203083693A00C6280C /* XCRemoteSwiftPackageReference "fedo-ios" */,
+				89EBBD51308DB54700EFB339 /* XCRemoteSwiftPackageReference "fedo-ios" */,
 			);
 			preferredProjectObjectVersion = 77;
 			productRefGroup = 89861F403059283D00166042 /* Products */;
@@ -515,7 +515,7 @@
 /* End XCConfigurationList section */
 
 /* Begin XCRemoteSwiftPackageReference section */
-		89D19D203083693A00C6280C /* XCRemoteSwiftPackageReference "fedo-ios" */ = {
+		89EBBD51308DB54700EFB339 /* XCRemoteSwiftPackageReference "fedo-ios" */ = {
 			isa = XCRemoteSwiftPackageReference;
 			repositoryURL = "https://github.com/getfedo/fedo-ios";
 			requirement = {
@@ -526,9 +526,9 @@
 /* End XCRemoteSwiftPackageReference section */
 
 /* Begin XCSwiftPackageProductDependency section */
-		89D19D213083693A00C6280C /* FedoKit */ = {
+		895AD2A3308E010C001A2D03 /* FedoKit */ = {
 			isa = XCSwiftPackageProductDependency;
-			package = 89D19D203083693A00C6280C /* XCRemoteSwiftPackageReference "fedo-ios" */;
+			package = 89EBBD51308DB54700EFB339 /* XCRemoteSwiftPackageReference "fedo-ios" */;
 			productName = FedoKit;
 		};
 /* End XCSwiftPackageProductDependency section */
