@@ -45,7 +45,7 @@ Captured on an iPhone 17 Pro simulator with the demo Fedo API key.
 - Xcode 26 or later
 - iOS 17 or later
 - Swift 6
-- [FedoKit](https://github.com/getfedo/fedo-ios) `0.5.0`, resolved by Xcode through Swift Package Manager
+- [FedoKit](https://github.com/getfedo/fedo-ios) `0.7.0`, resolved by Xcode through Swift Package Manager
 
 ## Quick start
 
