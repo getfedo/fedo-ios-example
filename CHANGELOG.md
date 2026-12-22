@@ -10,6 +10,16 @@ Each release notes the FedoKit version it targets.
 ## [Unreleased]
 
 
+## [0.7.0] - 2026-12-22
+
+Targets `sdk 0.7.0`.
+
+### Fedo SDK
+
+- The "Powered by Fedo" badge is now shown or hidden based on your Fedo
+  subscription plan. The backend decides, so there is nothing to change in
+  your code.
+
 ## [0.4.0] - 2026-10-17
 
 ### Changed
