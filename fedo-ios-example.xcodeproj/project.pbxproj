@@ -520,7 +520,7 @@
 			repositoryURL = "https://github.com/getfedo/fedo-ios";
 			requirement = {
 				kind = upToNextMajorVersion;
-				minimumVersion = 0.4.0;
+				minimumVersion = 0.7.0;
 			};
 		};
 /* End XCRemoteSwiftPackageReference section */
