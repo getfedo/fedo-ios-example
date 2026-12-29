@@ -6,8 +6,8 @@
       "kind" : "remoteSourceControl",
       "location" : "https://github.com/getfedo/fedo-ios",
       "state" : {
-        "revision" : "e1ff36c913c68a9f4177cd7d37f70ae76081f6c1",
-        "version" : "0.5.0"
+        "revision" : "201656fec6d49acf2a743776b13e02c2d12d6b4e",
+        "version" : "0.7.0"
       }
     }
   ],
